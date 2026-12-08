@@ -2,7 +2,7 @@ function Contact(){
   return (
     <main>
       <h1>Contact</h1>
-      <p>Email: seanyves138@gmail.com</p>
+      <p>Email: seanyvesbabiano@gmail.com</p>
       <p>GitHub: SeanTechOps</p>
 
       <form>
